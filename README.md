@@ -2,7 +2,6 @@
 [🚀 Live Dashboard](https://nba-undervalued-scout-eyeftjvfwkbot4vqb8q4yf.streamlit.app/)
 An interactive Streamlit dashboard that surfaces NBA players who help their teams through **rebounds, assists, steals and blocks** rather than points. Built on 2024–25 per-game data from Basketball-Reference.
 
-<!-- Add a screenshot: docs/screenshot.png -->
 ![Dashboard screenshot](docs/screenshot.png)
 
 ## Features
@@ -50,6 +49,8 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
+Tests run automatically on every push and pull request via GitHub Actions (`.github/workflows/ci.yml`).
+
 ## Project structure
 
 ```
@@ -69,7 +70,6 @@ tests/               unit tests for cleaning and metrics
 - Add a games-played reliability weighting to the position-adjusted score
 - Multi-season data and trend lines
 - Team-level view (which rosters are rich in undervalued contributors)
-- Deploy on Streamlit Community Cloud
 
 ## Data source
 
